@@ -1,0 +1,228 @@
+
+/* CS499 Professional ePortfolio */
+
+:root {
+    --primary: #142d4e;
+    --secondary: #245783;
+    --accent: #007f86;
+    --background: #f4f7fb;
+    --white: #ffffff;
+    --text: #243447;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+/* Header */
+
+header, .hero {
+    background: linear-gradient(135deg, #142d4e, #245783);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1, .hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    color: white;
+}
+
+header p, .hero p {
+    font-size: 1.15rem;
+    max-width: 850px;
+    margin: 10px auto;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #10243d;
+    padding: 15px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+nav a:hover {
+    background-color: var(--secondary);
+}
+
+/* Main Content */
+
+main, .container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+/* Portfolio Cards */
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-left: 5px solid var(--accent);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+    color: var(--primary);
+    font-size: 1.7rem;
+    margin: 10px 0 15px;
+}
+
+.card h3 {
+    color: var(--secondary);
+    margin: 18px 0 10px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+/* Category Labels */
+
+.category {
+    display: inline-block;
+    background-color: #e5f1f5;
+    color: #245783;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+/* Links and Buttons */
+
+a {
+    color: var(--secondary);
+}
+
+a:focus-visible {
+    outline: 3px solid #e6a23c;
+    outline-offset: 4px;
+}
+
+.button, .btn {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 8px 5px 8px 0;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.button:hover, .btn:hover {
+    background-color: var(--primary);
+}
+
+/* Pending Content */
+
+.pending {
+    color: #64748b;
+    font-style: italic;
+    background-color: #f1f5f9;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* Images and Videos */
+
+img, video, iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+    header h1, .hero h1 {
+        font-size: 2rem;
+    }
+
+    header, .hero {
+        padding: 40px 15px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        padding: 6px 8px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .card h2 {
+        font-size: 1.4rem;
+    }
+
+    main, .container {
+        padding: 0 12px;
+    }
+}
